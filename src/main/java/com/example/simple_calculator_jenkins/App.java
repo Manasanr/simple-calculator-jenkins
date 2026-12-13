@@ -1,10 +1,8 @@
 package com.example.simple_calculator_jenkins;
 
-/**
- * Hello world!
- */
 public class App {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Simple Calculator Application");
+        System.out.println("Running inside Docker Container");
     }
 }
